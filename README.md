@@ -38,10 +38,10 @@ I'm a **Computer Science student at Sheridan College**, specialising in Network 
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/harshpro02/network-security-ml">Guardian</a></h3>
-<a href="https://guardian-dty5.onrender.com"><img src="assets/guardian.png" alt="Guardian explaining a recorded network scan" width="100%" /></a>
+<a href="https://guardian.54.162.93.68.sslip.io"><img src="assets/guardian.png" alt="Guardian explaining a recorded network scan" width="100%" /></a>
 <p>Understand suspicious network traffic through packet-capture replay and flow inspection. Combines an ML detector with cross-flow scan alerts.</p>
 <p><sub>Python · FastAPI · Scapy · scikit-learn · GitHub Actions</sub></p>
-<p><a href="https://guardian-dty5.onrender.com">Live demo</a> · <a href="https://github.com/harshpro02/network-security-ml">Code & evaluation</a></p>
+<p><a href="https://guardian.54.162.93.68.sslip.io">Live demo</a> · <a href="https://github.com/harshpro02/network-security-ml">Code & evaluation</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/harshpro02/The-Interrogation-Room">Alibi</a></h3>
